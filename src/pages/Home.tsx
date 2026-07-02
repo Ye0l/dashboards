@@ -5,11 +5,11 @@ import {
   Sparkles,
   Server,
   LayoutDashboard,
-  Terminal,
-  FolderTree,
-  AppWindow,
-  Type,
-  Sheet,
+  BarChart3,
+  BookText,
+  Globe,
+  Newspaper,
+  PanelsTopLeft,
 } from 'lucide-react';
 
 const trendy = [
@@ -43,8 +43,8 @@ const oldschool = [
   {
     to: '/classic-erp',
     title: 'Classic Enterprise ERP',
-    era: '2000년대 SAP/Oracle풍',
-    desc: '그라디언트 타이틀바 + 촘촘한 그리드, 레거시 ERP 화면 재현',
+    era: '2000년대 엔터프라이즈풍',
+    desc: '진한 헤더바 + 촘촘한 그리드, 레거시 ERP 특유의 밀도 높은 화면',
     icon: Server,
     tint: 'from-slate-500 to-slate-700',
   },
@@ -57,44 +57,44 @@ const oldschool = [
     tint: 'from-indigo-500 to-blue-700',
   },
   {
-    to: '/dos-terminal',
-    title: 'DOS Terminal WMS',
-    era: '도스(DOS) 창고관리 프로그램풍',
-    desc: '네이비 화면 + 박스문자 테두리, F키 단축키 안내, 옛 창고관리 단말 재현',
-    icon: Terminal,
-    tint: 'from-blue-800 to-blue-950',
+    to: '/retro-bi',
+    title: 'Enterprise BI Report',
+    era: '2000년대 BI 리포트풍',
+    desc: '베이지 톤 + 세리프 헤더, 표·차트 중심의 옛 비즈니스 리포트 레이아웃',
+    icon: BarChart3,
+    tint: 'from-amber-600 to-yellow-800',
   },
   {
-    to: '/douzone-erp',
-    title: '더존식 국내 ERP',
-    era: '국내 회계/ERP 프로그램풍',
-    desc: '좌측 트리메뉴 + 탭 폼 + 촘촘한 그리드, 국내 중소기업에서 익숙한 화면',
-    icon: FolderTree,
-    tint: 'from-blue-600 to-sky-800',
+    to: '/greenbar-ledger',
+    title: 'Green-bar Ledger',
+    era: '연속용지 회계장부풍',
+    desc: '초록·흰 줄무늬 원장 스타일, 모노스페이스 정렬로 읽기 쉬운 재고 장부',
+    icon: BookText,
+    tint: 'from-green-600 to-emerald-800',
   },
   {
-    to: '/win98-classic',
-    title: 'Windows 98 클래식',
-    era: '윈도우 95/98 스타일',
-    desc: '입체 버튼 + 회색 창 UI, 오래된 PC 프로그램 특유의 각진 느낌',
-    icon: AppWindow,
-    tint: 'from-teal-600 to-slate-700',
+    to: '/retro-web',
+    title: 'Retro Web Portal',
+    era: '2000년대 웹 포털풍',
+    desc: '진한 네이비 배너 + 컬러 패널 헤더, 옛 사내 웹 시스템 느낌',
+    icon: Globe,
+    tint: 'from-blue-600 to-indigo-800',
   },
   {
-    to: '/senior-friendly',
-    title: '고령자 친화형 큰글씨',
-    era: '가독성 최우선 설계',
-    desc: '큰 글씨 + 고대비 색상 + 글자크기 조절, 어르신도 편하게 보는 화면',
-    icon: Type,
-    tint: 'from-blue-700 to-red-600',
+    to: '/print-report',
+    title: 'Print Report',
+    era: '인쇄 문서풍 (흑백)',
+    desc: '흑백 세리프 + 괘선 표, 종이에 출력한 재고 보고서 같은 정돈된 문서',
+    icon: Newspaper,
+    tint: 'from-neutral-500 to-neutral-800',
   },
   {
-    to: '/excel-style',
-    title: '엑셀 시트 스타일',
-    era: '엑셀 기반 재고대장풍',
-    desc: '셀 그리드 + 수식입력줄 + 시트탭, 엑셀로 재고 관리하던 화면 그대로',
-    icon: Sheet,
-    tint: 'from-green-600 to-green-800',
+    to: '/corporate-intranet',
+    title: 'Corporate Intranet',
+    era: '2005년경 사내 인트라넷풍',
+    desc: '회청색 그라디언트 패널 + 탭 네비, 차분한 기업 인트라넷 대시보드',
+    icon: PanelsTopLeft,
+    tint: 'from-sky-600 to-blue-800',
   },
 ];
 
@@ -141,7 +141,7 @@ export default function Home() {
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-slate-600">
           React + Vite + Tailwind + Recharts로 만든 목업 데이터 기반 대시보드입니다. 요즘 유행하는
-          스타일과 올드스쿨 ERP/사무 프로그램 스타일을 함께 담았습니다. 각 카드를 눌러 확인하세요.
+          스타일과 올드한 느낌의 스타일을 함께 담았습니다. 각 카드를 눌러 확인하세요.
         </p>
 
         <h2 className="mt-14 text-xl font-bold text-slate-900">요즘 트렌드 스타일</h2>
@@ -151,7 +151,7 @@ export default function Home() {
           ))}
         </div>
 
-        <h2 className="mt-14 text-xl font-bold text-slate-900">올드스쿨 · 나이든 사용자 친화 스타일</h2>
+        <h2 className="mt-14 text-xl font-bold text-slate-900">올드한 느낌의 스타일</h2>
         <div className="mt-5 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {oldschool.map((s) => (
             <SampleCard key={s.to} {...s} />

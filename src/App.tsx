@@ -5,11 +5,11 @@ import DarkCommand from './pages/DarkCommand';
 import MinimalClean from './pages/MinimalClean';
 import ClassicErp from './pages/ClassicErp';
 import AdminLte from './pages/AdminLte';
-import DosTerminal from './pages/DosTerminal';
-import DouzoneErp from './pages/DouzoneErp';
-import Win98Classic from './pages/Win98Classic';
-import SeniorFriendly from './pages/SeniorFriendly';
-import ExcelStyle from './pages/ExcelStyle';
+import RetroBi from './pages/RetroBi';
+import GreenbarLedger from './pages/GreenbarLedger';
+import RetroWeb from './pages/RetroWeb';
+import PrintReport from './pages/PrintReport';
+import CorporateIntranet from './pages/CorporateIntranet';
 
 function App() {
   return (
@@ -21,11 +21,11 @@ function App() {
         <Route path="/minimal-clean" element={<MinimalClean />} />
         <Route path="/classic-erp" element={<ClassicErp />} />
         <Route path="/admin-lte" element={<AdminLte />} />
-        <Route path="/dos-terminal" element={<DosTerminal />} />
-        <Route path="/douzone-erp" element={<DouzoneErp />} />
-        <Route path="/win98-classic" element={<Win98Classic />} />
-        <Route path="/senior-friendly" element={<SeniorFriendly />} />
-        <Route path="/excel-style" element={<ExcelStyle />} />
+        <Route path="/retro-bi" element={<RetroBi />} />
+        <Route path="/greenbar-ledger" element={<GreenbarLedger />} />
+        <Route path="/retro-web" element={<RetroWeb />} />
+        <Route path="/print-report" element={<PrintReport />} />
+        <Route path="/corporate-intranet" element={<CorporateIntranet />} />
       </Routes>
     </HashRouter>
   );
